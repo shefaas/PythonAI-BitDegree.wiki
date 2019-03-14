@@ -8,7 +8,7 @@
 
 # General
 * Constant nodes doesn’t hold its value until the session actually started.
-* Tensor Shape: is the size of data where [5.0] has shape (1,) and [[3.0],[2.0]] has shape (2,1).
+* Tensor Shape: is the size of data where [5.0] has shape (1,) and [ [3.0], [2.0] ] has shape (2,1).
 * Variable nodes needs a global variables initializer to initialize all the variables before it being used during session running.
 * Assigning a new value for a variable needs to be taken during session running.
 
