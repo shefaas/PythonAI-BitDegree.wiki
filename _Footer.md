@@ -1,1 +1,0 @@
-[Go to TensorFlow Basics Page](https://github.com/shefaas/PythonAI-BitDegree/wiki/TensorFlow-Basics)
