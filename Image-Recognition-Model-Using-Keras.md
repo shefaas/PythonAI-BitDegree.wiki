@@ -8,7 +8,7 @@
 5. Dropout Layer.
 6. Dense Layer.
 
-# 2D Convolution Layer (Conv2D)
+# [2D Convolution Layer (Conv2D)](https://keras.io/layers/convolutional/)
 
 ### From Docs:
 `keras.layers.Conv2D(filters, kernel_size, strides=(1, 1), padding='valid', data_format=None, dilation_rate=(1, 1), activation=None, use_bias=True, kernel_initializer='glorot_uniform', bias_initializer='zeros', kernel_regularizer=None, bias_regularizer=None, activity_regularizer=None, kernel_constraint=None, bias_constraint=None)`
@@ -25,7 +25,7 @@
 * padding (same): padding for the kernel or window. same means …..
 * Kernel_constraint (3): constraint function applied to the kernel. MaxNorm constraints the norm to be less than or equal to a specific value, which is 3.
 
-# 2D Max Pooling Layer (MaxPooling2D)
+# [2D Max Pooling Layer (MaxPooling2D)](https://keras.io/layers/pooling/)
 
 ### From Docs:
 `keras.layers.MaxPooling2D(pool_size=(2, 2), strides=None, padding='valid', data_format=None)`
@@ -37,7 +37,7 @@
 * pool_size (2, 2): to downscale the two dimensions by half.
 
 
-# Dense Layer (Dense)
+# [Dense Layer (Dense)](https://keras.io/layers/core/)
 
 ### From Docs:
 `keras.layers.Dense(units, activation=None, use_bias=True, kernel_initializer='glorot_uniform', bias_initializer='zeros', kernel_regularizer=None, bias_regularizer=None, activity_regularizer=None, kernel_constraint=None, bias_constraint=None)`
@@ -50,12 +50,12 @@
 * activation (softmax): activation function called Softmax where softmax normalization is applied.
 
 
-# Flatten Layer (Flatten)
+# [Flatten Layer (Flatten)](https://keras.io/layers/core/)
 
 * To flatten the output means transform it to one dimension.
 
 
-# Dropout Layer (Dropout)
+# [Dropout Layer (Dropout)](https://keras.io/layers/core/)
 
 ### From Docs:
 `keras.layers.Dropout(rate, noise_shape=None, seed=None)`
